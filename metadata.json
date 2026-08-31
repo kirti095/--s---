@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Management System Analysis Dashboard",
+  "description": "Interactive Power BI & SQL style analytics dashboard analyzing 50K+ hospital appointments with DAX metrics, cancellation rates, department load, doctor performance, financial insights, and simulated scenario modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
